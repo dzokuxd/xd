@@ -1,0 +1,37 @@
+{
+    "admin_roles": ["👑 Właściciel", "🛡️ Admin", "⚔️ Moderator", "🔧 Helper"],
+    "staff_roles": ["🛡️ Admin", "⚔️ Moderator", "🔧 Helper", "💎 Booster"],
+    "verified_roles": ["✅ Zweryfikowany", "✅ Weryfikacja-MC"],
+    "proposals": {
+        "threshold_votes": 10,
+        "threshold_percent": 50,
+        "channels": {
+            "proposals": "🆒 . propozycje-gildie",
+            "best": "🌟 . propozycje-najlepsze",
+            "added": "✅ . propozycje-dodane-gildie"
+        }
+    },
+    "stats": {"update_interval_minutes": 3},
+    "help_system": {"category_name": ". ADMINISTRACJA .", "channel_suffix": "-pomagam", "debounce_seconds": 5},
+    "channels": {
+        "verify": "🔐 . weryfikacja",
+        "announcements": "📢 . ogłoszenia",
+        "rewards": "🎁 . nagrody",
+        "booster": "💎 . booster"
+    },
+    "activity_points": {
+        "verification": 50,
+        "daily_online": 25,
+        "daily_online_booster": 38,
+        "proposal_accepted": 5,
+        "proposal_vote": 1,
+        "proposal_comment": 1,
+        "proposal_comment_max_per_user": 5,
+        "poll_participation": 2,
+        "contest_participation": 2,
+        "announcement_reaction": 2,
+        "ranking_update_minutes": 10
+    },
+    "backup": {"enabled": true, "max_backups": 7},
+    "logging": {"level": "INFO", "file": "bot.log", "max_bytes": 10485760, "backup_count": 5}
+}

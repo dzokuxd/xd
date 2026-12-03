@@ -1,0 +1,10 @@
+venv/
+.env
+*.db
+data/
+logs/
+*.log
+__pycache__/
+*.pyc
+.vscode/
+.idea/

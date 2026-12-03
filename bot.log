@@ -1,0 +1,222 @@
+2026-11-27 22:56:17,301 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-27 22:56:17,305 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-27 22:56:17,308 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-27 22:56:17,310 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-27 22:56:17,312 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-27 22:56:17,315 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-27 22:56:17,321 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-27 22:56:17,328 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-27 22:56:17,331 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-27 22:56:17,645 [INFO] EasyAgeBot: Slash synced: 17
+2026-11-27 22:56:20,124 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-27 22:56:20,288 [INFO] EasyAgeBot: Backup: easyage_20261127_225620.db
+2026-11-27 22:56:54,330 [INFO] EasyAgeBot: Setup wykonany na RUST
+2026-11-27 22:58:05,391 [INFO] EasyAgeBot: +50 pkt 414852626409193473: Weryfikacja
+2026-11-27 23:01:59,116 [INFO] EasyAgeBot: Kanał pomocy+: dzokv-pomagam
+2026-11-27 23:02:39,902 [INFO] EasyAgeBot: +2 pkt 414852626409193473: Konkurs KONK-1795816954
+2026-11-27 23:03:50,736 [INFO] EasyAgeBot: Konkurs KONK-1795816954 zakończony
+2026-11-27 23:06:46,736 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-27 23:06:46,742 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-27 23:06:46,745 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-27 23:06:46,749 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-27 23:06:46,751 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-27 23:06:46,754 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-27 23:06:46,758 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-27 23:06:46,766 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-27 23:06:46,767 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-27 23:06:47,083 [INFO] EasyAgeBot: Slash synced: 18
+2026-11-27 23:06:49,593 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-27 23:06:49,724 [INFO] EasyAgeBot: Backup: easyage_20261127_230649.db
+2026-11-27 23:11:27,403 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-27 23:11:27,410 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-27 23:11:27,411 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-27 23:11:27,414 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-27 23:11:27,415 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-27 23:11:27,416 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-27 23:11:27,417 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-27 23:11:27,419 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-27 23:11:27,422 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-27 23:11:27,786 [INFO] EasyAgeBot: Slash synced: 19
+2026-11-27 23:11:30,240 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-27 23:11:30,373 [INFO] EasyAgeBot: Backup: easyage_20261127_231130.db
+2026-11-27 23:17:17,662 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-27 23:17:17,668 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-27 23:17:17,669 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-27 23:17:17,670 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-27 23:17:17,670 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-27 23:17:17,671 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-27 23:17:17,672 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-27 23:17:17,674 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-27 23:17:17,675 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-27 23:17:17,967 [INFO] EasyAgeBot: Slash synced: 19
+2026-11-27 23:17:20,419 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-27 23:17:20,552 [INFO] EasyAgeBot: Backup: easyage_20261127_231720.db
+2026-11-27 23:17:41,182 [INFO] EasyAgeBot: Setup wykonany na RUST
+2026-11-27 23:18:14,755 [INFO] EasyAgeBot: Zweryfikowano: dzokv
+2026-11-27 23:18:32,293 [INFO] EasyAgeBot: Nowa propozycja PROP-0001
+2026-11-27 23:20:25,856 [INFO] EasyAgeBot: Kanał pomocy+: dzokv-pomagam
+2026-11-27 23:24:16,987 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-27 23:24:16,992 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-27 23:24:16,993 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-27 23:24:16,995 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-27 23:24:16,995 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-27 23:24:16,996 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-27 23:24:16,997 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-27 23:24:16,998 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-27 23:24:17,003 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-27 23:24:17,477 [INFO] EasyAgeBot: Slash synced: 20
+2026-11-27 23:24:19,927 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-27 23:24:20,056 [INFO] EasyAgeBot: Backup: easyage_20261127_232420.db
+2026-11-27 23:32:16,985 [INFO] EasyAgeBot: Kanał pomocy-: dzokv-pomagam
+2026-11-27 23:51:40,499 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-27 23:51:40,506 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-27 23:51:40,508 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-27 23:51:40,511 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-27 23:51:40,512 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-27 23:51:40,512 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-27 23:51:40,513 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-27 23:51:40,515 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-27 23:51:40,516 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-27 23:51:40,985 [INFO] EasyAgeBot: Slash synced: 20
+2026-11-27 23:51:43,433 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-27 23:51:43,564 [INFO] EasyAgeBot: Backup: easyage_20261127_235143.db
+2026-11-27 23:51:56,684 [INFO] EasyAgeBot: Rename: 💎→booster -> 💎→booster
+2026-11-27 23:51:56,987 [INFO] EasyAgeBot: Rename: 📢→ogłoszenia -> 📢→ogłoszenia
+2026-11-27 23:51:57,244 [INFO] EasyAgeBot: Rename: 🔧→changelog-gildie -> 🔧→changelog-gildie
+2026-11-27 23:51:57,429 [INFO] EasyAgeBot: Rename: 🔧→faq-gildie -> 🔧→faq-gildie
+2026-11-27 23:51:57,659 [INFO] EasyAgeBot: Rename: 🔧→regulamin-cuboidów -> 🔧→regulamin-cuboidów
+2026-11-27 23:51:57,847 [INFO] EasyAgeBot: Rename: 📅→plan-edycji -> 📅→plan-edycji
+2026-11-27 23:51:58,035 [INFO] EasyAgeBot: Rename: 🏆→eventy-gildie -> 🏆→eventy-gildie
+2026-11-27 23:51:58,316 [INFO] EasyAgeBot: Rename: 🏆→wyniki-eventów -> 🏆→wyniki-eventów
+2026-11-27 23:51:58,532 [INFO] EasyAgeBot: Rename: 🆒→propozycje-gildie -> 🆒→propozycje-gildie
+2026-11-27 23:51:58,723 [INFO] EasyAgeBot: Rename: 🌟→propozycje-najlepsze -> 🌟→propozycje-najlepsze
+2026-11-27 23:51:58,925 [INFO] EasyAgeBot: Rename: ✅→propozycje-dodane-gildie -> ✅→propozycje-dodane-gildie
+2026-11-27 23:51:59,110 [INFO] EasyAgeBot: Rename: 💬→chat -> 💬→chat
+2026-11-27 23:51:59,300 [INFO] EasyAgeBot: Rename: 🐸→memy -> 🐸→memy
+2026-11-27 23:51:59,634 [INFO] EasyAgeBot: Rename: 📝→rekrutacje -> 📝→rekrutacje
+2026-11-27 23:51:59,845 [INFO] EasyAgeBot: Rename: 📋→podania -> 📋→podania
+2026-11-27 23:52:00,063 [INFO] EasyAgeBot: Rename: 📋→podania-info -> 📋→podania-info
+2026-11-27 23:52:00,334 [INFO] EasyAgeBot: Rename: 🎈→nagroda-dc -> 🎈→nagroda-dc
+2026-11-27 23:52:00,547 [INFO] EasyAgeBot: Rename: 🎁→nagrody -> 🎁→nagrody
+2026-11-27 23:52:00,801 [INFO] EasyAgeBot: Rename: 💎→nagroda-booster -> 💎→nagroda-booster
+2026-11-27 23:52:00,994 [INFO] EasyAgeBot: Rename: 🔇→poczekalnia -> 🔇→poczekalnia
+2026-11-27 23:52:01,189 [INFO] EasyAgeBot: Rename: 🐛→bugi -> 🐛→bugi
+2026-11-27 23:52:01,406 [INFO] EasyAgeBot: Rename: 📝→notatki -> 📝→notatki
+2026-11-27 23:52:01,600 [INFO] EasyAgeBot: Rename: 📊→statystyki-serwera -> 📊→statystyki-serwera
+2026-11-27 23:52:01,800 [INFO] EasyAgeBot: Rename: 📋→logi -> 📋→logi
+2026-11-27 23:52:02,006 [INFO] EasyAgeBot: Rename: 🗳️→decyzje -> 🗳️→decyzje
+2026-11-27 23:52:02,933 [INFO] EasyAgeBot: Setup wykonany na RUST
+2026-11-27 23:53:15,505 [INFO] EasyAgeBot: +50 pkt 369096903666696194: Weryfikacja
+2026-11-27 23:53:48,972 [INFO] EasyAgeBot: Kanał pomocy+: dzokv-pomagam
+2026-11-27 23:55:20,183 [INFO] EasyAgeBot: +50 pkt 959064303263174696: Weryfikacja
+2026-11-27 23:55:20,962 [INFO] EasyAgeBot: Zweryfikowano: wujaontop
+2026-11-27 23:55:40,345 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Głos na propozycję
+2026-11-28 00:18:09,113 [INFO] EasyAgeBot: +50 pkt 344942073666863117: Weryfikacja
+2026-11-28 00:22:34,752 [INFO] EasyAgeBot: Kanał pomocy-: dzokv-pomagam
+2026-11-28 00:23:00,498 [INFO] EasyAgeBot: Zatrzymano (Ctrl+C)
+2026-11-28 12:29:36,435 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\easyage-bot\data\easyage.db
+2026-11-28 12:29:36,436 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-28 12:29:36,438 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-28 12:29:36,439 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-28 12:29:36,440 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-28 12:29:36,440 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-28 12:29:36,441 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-28 12:29:36,451 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-28 12:29:36,452 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-28 12:29:36,760 [INFO] EasyAgeBot: Slash synced: 21
+2026-11-28 12:29:39,234 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-28 12:29:39,365 [INFO] EasyAgeBot: Backup: easyage_20261128_122939.db
+2026-11-28 12:31:40,115 [INFO] EasyAgeBot: +2 pkt 414852626409193473: Ankieta (yes)
+2026-11-28 12:32:34,083 [INFO] EasyAgeBot: Zatrzymano (Ctrl+C)
+2026-11-28 11:34:50,792 [INFO] EasyAgeBot: Baza danych gotowa: /home/container/data/easyage.db
+2026-11-28 11:34:50,797 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-28 11:34:50,798 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-28 11:34:50,800 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-28 11:34:50,801 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-28 11:34:50,802 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-28 11:34:50,806 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-28 11:34:50,814 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-28 11:34:50,816 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-28 11:34:51,100 [INFO] EasyAgeBot: Slash synced: 21
+2026-11-28 11:34:53,598 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-28 11:34:53,731 [INFO] EasyAgeBot: Backup: easyage_20261128_113453.db
+2026-11-28 11:34:54,653 [INFO] EasyAgeBot: Konkurs KONK-1795865349 zakończony
+2026-11-28 11:36:53,559 [INFO] EasyAgeBot: +2 pkt 414852626409193473: Ankieta (yes)
+2026-11-28 11:46:54,067 [INFO] EasyAgeBot: Ankieta ANK-1795865797 zakończona
+2026-11-28 13:08:59,144 [INFO] EasyAgeBot: Kanał pomocy+: dzokv-pomagam
+2026-11-28 13:09:10,428 [INFO] EasyAgeBot: Kanał pomocy-: dzokv-pomagam
+2026-11-28 13:10:00,533 [INFO] EasyAgeBot: +2 pkt 414852626409193473: Ankieta (yes)
+2026-11-28 13:12:43,542 [INFO] EasyAgeBot: Nowa propozycja PROP-0003
+2026-11-28 13:20:24,164 [INFO] EasyAgeBot: Ankieta ANK-1795871396 zakończona
+2026-11-28 13:40:49,572 [INFO] EasyAgeBot: Kanał pomocy+: ☠-叔父谷岸-☠-pomagam
+2026-11-28 13:55:22,984 [INFO] EasyAgeBot: +2 pkt 959064303263174696: Ankieta (yes)
+2026-11-28 13:55:26,430 [INFO] EasyAgeBot: +2 pkt 959064303263174696: Konkurs KONK-1795861856
+2026-11-28 14:49:53,629 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.2h)
+2026-11-28 15:30:50,678 [INFO] EasyAgeBot: Kanał pomocy-: ☠-叔父谷岸-☠-pomagam
+2026-11-28 16:19:53,617 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.2h)
+2026-11-28 17:04:53,629 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-28 18:04:53,606 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-28 19:04:53,609 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.1h)
+2026-11-28 20:04:53,629 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.1h)
+2026-11-28 21:04:53,629 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.2h)
+2026-11-28 22:04:53,602 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.2h)
+2026-11-28 22:49:53,613 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-29 09:55:06,269 [INFO] EasyAgeBot: Kanał pomocy+: ☠-叔父谷岸-☠-pomagam
+2026-11-29 10:19:53,630 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.2h)
+2026-11-29 11:04:53,616 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.2h)
+2026-11-29 11:12:59,027 [INFO] EasyAgeBot: Kanał pomocy+: dzokv-pomagam
+2026-11-29 11:17:51,557 [INFO] EasyAgeBot: Kanał pomocy-: dzokv-pomagam
+2026-11-29 11:19:53,606 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.2h)
+2026-11-29 12:04:53,622 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-29 12:04:53,624 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.2h)
+2026-11-29 12:49:53,601 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.0h)
+2026-11-29 13:04:53,630 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-29 13:49:53,631 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.0h)
+2026-11-29 14:04:53,629 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.1h)
+2026-11-29 14:49:53,605 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.1h)
+2026-11-29 15:04:53,630 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.1h)
+2026-11-29 15:49:53,619 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.1h)
+2026-11-29 16:04:53,650 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.1h)
+2026-11-29 16:49:53,619 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.2h)
+2026-11-29 17:04:53,609 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.2h)
+2026-11-29 17:49:53,629 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-29 17:49:53,630 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.2h)
+2026-11-29 18:34:53,608 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.0h)
+2026-11-29 18:49:53,605 [INFO] EasyAgeBot: +1 pkt 348450528600129536: Czas online (1.0h)
+2026-11-29 19:04:53,631 [INFO] EasyAgeBot: +1 pkt 1046192862804586559: Czas online (1.0h)
+2026-11-29 19:34:53,631 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.0h)
+2026-11-29 20:04:53,619 [INFO] EasyAgeBot: +1 pkt 1046192862804586559: Czas online (1.0h)
+2026-11-29 20:19:53,609 [INFO] EasyAgeBot: +1 pkt 369096903666696194: Czas online (1.1h)
+2026-11-29 20:34:53,602 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.1h)
+2026-11-29 21:34:53,606 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.1h)
+2026-11-29 21:38:43,484 [INFO] EasyAgeBot: Kanał pomocy-: ☠-叔父谷岸-☠-pomagam
+2026-11-29 21:55:14,540 [INFO] EasyAgeBot: Zatrzymano (Ctrl+C)
+2026-11-29 21:56:11,604 [INFO] EasyAgeBot: Baza danych gotowa: /home/container/data/easyage.db
+2026-11-29 21:56:11,605 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-29 21:56:11,606 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-29 21:56:11,607 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-29 21:56:11,607 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-29 21:56:11,608 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-29 21:56:11,608 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-29 21:56:11,610 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-29 21:56:11,610 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-29 21:56:12,730 [INFO] EasyAgeBot: Slash synced: 21
+2026-11-29 21:56:15,171 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-29 21:56:15,300 [INFO] EasyAgeBot: Backup: easyage_20261129_215615.db
+2026-11-30 09:29:29,916 [INFO] EasyAgeBot: Kanał pomocy+: ☠-叔父谷岸-☠-pomagam
+2026-11-30 10:41:15,181 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.2h)
+2026-11-30 11:26:15,199 [INFO] EasyAgeBot: +1 pkt 959064303263174696: Czas online (1.0h)
+2026-11-30 12:16:20,512 [INFO] EasyAgeBot: Kanał pomocy-: ☠-叔父谷岸-☠-pomagam
+2026-11-30 13:12:22,371 [INFO] EasyAgeBot: Zatrzymano (Ctrl+C)
+2026-11-30 15:21:19,586 [INFO] EasyAgeBot: Baza danych gotowa: C:\Users\dzoku\Desktop\export-447cbe19-4813-4a6c-b61e-6ef8780bbc20\data\easyage.db
+2026-11-30 15:21:19,593 [INFO] EasyAgeBot: Cog OK: cogs.setup
+2026-11-30 15:21:19,595 [INFO] EasyAgeBot: Cog OK: cogs.verification
+2026-11-30 15:21:19,598 [INFO] EasyAgeBot: Cog OK: cogs.stats
+2026-11-30 15:21:19,600 [INFO] EasyAgeBot: Cog OK: cogs.booster
+2026-11-30 15:21:19,603 [INFO] EasyAgeBot: Cog OK: cogs.help_system
+2026-11-30 15:21:19,610 [INFO] EasyAgeBot: Cog OK: cogs.proposals
+2026-11-30 15:21:19,619 [INFO] EasyAgeBot: Cog OK: cogs.activity_points
+2026-11-30 15:21:19,622 [INFO] EasyAgeBot: Cog OK: cogs.admin
+2026-11-30 15:21:19,920 [INFO] EasyAgeBot: Slash synced: 21
+2026-11-30 15:21:22,434 [INFO] EasyAgeBot: Zalogowano: EasyAge#4204 | serwery: 1
+2026-11-30 15:21:22,578 [INFO] EasyAgeBot: Backup: easyage_20261130_152122.db
